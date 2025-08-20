@@ -1,0 +1,37 @@
+# Python
+_pycache_/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.env/
+.venv/
+env/
+venv/
+ENV/
+pip-wheel-metadata/
+
+# Jupyter/IPython
+.ipynb_checkpoints
+*.ipynb_convert
+
+# SQLite databases (keep cricsheet.db if you want to version control it, else ignore it)
+*.sqlite3
+*.db
+
+# Results and output CSVs
+/results/
+*.csv
+
+# Power BI
+*.pbix
+*.pbit
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
